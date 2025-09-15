@@ -5,7 +5,7 @@ Cabrera Catari, Camila Fernanda (2021069824)
 
 Melendez Huarachi, Gabriel Fari (2021070311)
 
-Descripción
+- Descripción
 Simulapp es una aplicación desarrollada en Flutter que permite simular desarrollo de examenes de certificación en inglés.
 El proyecto está diseñado para funcionar en Android, aprovechando la portabilidad de Flutter.
 
